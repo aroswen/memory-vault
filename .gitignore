@@ -1,0 +1,11 @@
+node_modules/
+contracts/out/
+contracts/cache/
+contracts/lib/
+vault/out/
+.env*
+*.key
+pk*
+*key*.txt
+memory.txt
+.DS_Store
