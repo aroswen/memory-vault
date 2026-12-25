@@ -7,7 +7,7 @@ This is the part of [Aroswen](https://aroswen.com) you should not have to trust 
 ## Status
 
 - An early contract is on Robinhood Chain (chain ID 4663) at [`0xa2e52714c5cae27dc181a01cc0b6c45416efe9d8`](https://robinhoodchain.blockscout.com/address/0xa2e52714c5cae27dc181a01cc0b6c45416efe9d8). It holds our sample, three pages about a made-up person.
-- **It is a memory contract, not a token.** Please don't send anything to it. There is no Aroswen token.
+- **It is a memory contract, not a token.** Please don't send anything to it. The $AROSWEN token is a separate contract, `0x539F603a2f979Fa4E5a57f2eF7a8bA5e5c83B565`, and nothing in this repository depends on it.
 - **Nobody outside our team has reviewed this code yet.** The contract may be replaced before real people store anything in it.
 - The Aroswen app does not write to the chain yet. That opens after an outside review.
 
